@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스탠드 방향에 따른 그림자 변화</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <p class="subject">컴퓨터 그래픽스 개인 프로젝트</p>
+            <h1>스탠드 방향에 따른 그림자 변화</h1>
+            <p>방향 버튼을 눌러 책과 컵의 그림자를 비교해 보세요.</p>
+        </header>
+
+        <canvas id="glCanvas" width="900" height="480"
+                aria-label="책상 위 스탠드, 책, 컵과 방향에 따른 그림자">
+            WebGL을 사용할 수 있는 브라우저에서 실행해 주세요.
+        </canvas>
+
+        <div class="controls" aria-label="스탠드 조작">
+            <span>스탠드 방향</span>
+            <button id="leftButton" data-direction="left" aria-pressed="false">왼쪽</button>
+            <button id="centerButton" data-direction="center" aria-pressed="true">가운데</button>
+            <button id="rightButton" data-direction="right" aria-pressed="false">오른쪽</button>
+            <button id="lightButton" class="light">조명 끄기</button>
+            <button id="resetButton">초기화</button>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+        <p class="note">그림자는 방향별로 정한 좌표와 크기를 이용해 표현하였습니다.</p>
+        <footer>소프트웨어학과 32252554 안태현</footer>
+    </main>
+</body>
+</html>
